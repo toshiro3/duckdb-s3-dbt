@@ -1,0 +1,25 @@
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# dbt
+workspace/dbt_project/target/
+workspace/dbt_project/dbt_packages/
+workspace/dbt_project/logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Docker
+minio-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

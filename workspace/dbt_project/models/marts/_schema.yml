@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: fct_order_details
+    description: "注文明細ファクトテーブル（顧客・商品情報を結合済み）"
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: total_amount
+        tests:
+          - not_null
+
+  - name: mart_monthly_sales
+    description: "月別売上サマリ"
+    columns:
+      - name: order_month
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_category_sales
+    description: "カテゴリ別売上サマリ"
+    columns:
+      - name: category
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_customer_summary
+    description: "顧客別購買サマリ"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null

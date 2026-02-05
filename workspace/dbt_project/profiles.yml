@@ -1,0 +1,17 @@
+duckdb_s3_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /workspace/dbt_project/duckdb_s3.duckdb
+      threads: 4
+      extensions:
+        - httpfs
+        - parquet
+      settings:
+        s3_region: "us-east-1"
+        s3_access_key_id: "minioadmin"
+        s3_secret_access_key: "minioadmin"
+        s3_endpoint: "minio:9000"
+        s3_use_ssl: false
+        s3_url_style: "path"
